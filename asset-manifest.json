@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/redux-todo/static/css/main.4ed1a0ef.css",
+    "main.js": "/redux-todo/static/js/main.ef300002.js",
+    "index.html": "/redux-todo/index.html",
+    "main.4ed1a0ef.css.map": "/redux-todo/static/css/main.4ed1a0ef.css.map",
+    "main.ef300002.js.map": "/redux-todo/static/js/main.ef300002.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4ed1a0ef.css",
+    "static/js/main.ef300002.js"
+  ]
+}
