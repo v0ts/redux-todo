@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/redux-todo/static/css/main.4ed1a0ef.css",
-    "main.js": "/redux-todo/static/js/main.ef300002.js",
+    "main.css": "/redux-todo/static/css/main.80755dc3.css",
+    "main.js": "/redux-todo/static/js/main.5dcdb760.js",
     "index.html": "/redux-todo/index.html",
-    "main.4ed1a0ef.css.map": "/redux-todo/static/css/main.4ed1a0ef.css.map",
-    "main.ef300002.js.map": "/redux-todo/static/js/main.ef300002.js.map"
+    "main.80755dc3.css.map": "/redux-todo/static/css/main.80755dc3.css.map",
+    "main.5dcdb760.js.map": "/redux-todo/static/js/main.5dcdb760.js.map"
   },
   "entrypoints": [
-    "static/css/main.4ed1a0ef.css",
-    "static/js/main.ef300002.js"
+    "static/css/main.80755dc3.css",
+    "static/js/main.5dcdb760.js"
   ]
 }
