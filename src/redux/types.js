@@ -3,4 +3,5 @@ export const editTodo = 'todo/edit'
 export const removeTodo = 'todo/remove'
 export const setCompletedTodo = 'todo/completed'
 export const updateFilter = 'todo/filter/update'
-
+export const updateIsDoneFilter = 'todo/filter/isDone'
+export const updateIsAllFilter = 'todo/filter/isAll'

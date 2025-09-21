@@ -1,4 +1,4 @@
-.list { 
+.list {
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -6,8 +6,8 @@
 	gap: 20px;
 }
 
-.item { 
-	display: flex; 
+.item {
+	display: flex;
 	width: 400px;
 	justify-content: space-between;
 	align-items: center;
@@ -16,7 +16,7 @@
 	padding: 10px;
 }
 
-.close { 
+.close {
 	background-color: white;
 	border-radius: 20px;
 	padding: 0;
@@ -27,10 +27,41 @@
 	transition: all 250ms;
 }
 
-.close:hover, .close:focus { 
+.close:hover,
+.close:focus {
 	transform: scale(1.1);
 }
 
-.checkbox { 
+.checkbox {
 	cursor: pointer;
+}
+
+.buttonList {
+	list-style: none;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+}
+
+.text {
+	margin: 0;
+	padding: 5px;
+	background-color: wheat;
+	border: 1px solid transparent;
+	border-radius: 20px;
+	outline: none;
+	width: 300px;
+}
+
+.text:hover,
+.text:focus {
+	border: 1px solid grey;
+	border-radius: 20px;
+}
+
+.text:active { 
+	border: 1px solid grey;
 }

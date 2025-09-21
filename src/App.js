@@ -1,14 +1,12 @@
 import './App.css'
 import { CreateTodo } from './components/CreateTodo/CreateTodo'
-import { Filter } from './components/Filter/Filter'
-import { TodoList } from './components/TodoList/TodoList'
+import { SidePanel } from './components/SidePanel/SidePanel'
 
 function App() {
 	return (
 		<div className='App'>
 			<CreateTodo />
-			<Filter />
-			<TodoList />
+			<SidePanel />
 		</div>
 	)
 }
